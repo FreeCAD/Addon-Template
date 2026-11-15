@@ -154,3 +154,10 @@ freecad -M <path to MyAddon>
 
 See instructions here:
 https://freecad.github.io/Addon-Academy/
+
+
+## External references
+
+- FreeCAD Wiki: https://wiki.freecad.org/
+- Addon Academy: https://freecad.github.io/Addon-Academy/
+- LLM Skills for FreeCAD Addons Development: https://github.com/mnesarco/freecad-skills
