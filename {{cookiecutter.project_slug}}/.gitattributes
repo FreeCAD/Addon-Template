@@ -1,0 +1,2 @@
+# Do not include developer docs in the zip archive (example)
+/dev-docs export-ignore
